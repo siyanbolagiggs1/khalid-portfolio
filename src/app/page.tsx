@@ -14,8 +14,8 @@ const butterflies = [
 ];
 
 const marquee = [
-  "Python", "PyTorch", "LoRA", "RAG", "pgvector", "MCP", "Go", "TypeScript", "NestJS",
-  "Kafka", "Kubernetes", "Next.js", "MongoDB", "Redis", "OpenAI Whisper", "Groq", "Gemini",
+  "Go", "Node.js", "TypeScript", "Next.js", "React Native", "MongoDB",
+  "Redis", "Docker", "Paystack", "WebSocket", "OpenAI Whisper", "Groq", "Gemini",
 ];
 
 const aboutStats = [
@@ -35,7 +35,7 @@ type Project = {
 const experience: Project[] = [
   {
     name: "micro1",
-    meta: "AI Training Expert · Contract · October 2026 to Present",
+    meta: "AI Training Expert · Contract · October 2026 to December 2026",
     description:
       "Build reinforcement learning coding environments that are used to train frontier models. Each environment comes from a real open source pull request, with a task specification, screen recording media, and verifier tests that score model attempts. Calibrate difficulty through repeated frontier model runs (target of 1 to 2 passes out of 4), run failure analysis so tests reward genuine solutions rather than shortcuts, and run media ablation checks to confirm each task measures the capability it claims to.",
     tags: ["Reinforcement Learning", "RL Environments", "Verifier Design", "Model Evaluation", "Failure Analysis"],
@@ -57,58 +57,43 @@ const experience: Project[] = [
     link: { href: "https://justtalkapp.com/", label: "Visit app site" },
   },
   {
-    name: "Cuesoft",
+    name: "expendit",
     meta: "Open Source Contributor · Internship · June 2026 to November 2026",
     description:
-      "Open source work on expendit, apparule and upstat. Built expendit's LLM pipeline that extracts, categorizes and summarizes transactions from bank statement text and scanned images, with quota aware model routing across Vertex AI, Groq and Gemini, automatic fallback, and chunking to stay within token budgets. Built privacy guardrails for AI on financial data: consent gated processing and no prompt or response logging. Co-authored Cuesoft's open source AI harness (Claude Code skills, a bootstrap CLI and trigger evals), and rebuilt expendit into Kafka connected NestJS, Python and Go services on Kubernetes and Cloud Run.",
-    tags: ["Python", "Go", "NestJS", "Vertex AI", "Groq & Gemini", "Kafka", "Kubernetes"],
+      "Open source expense tracking app, at Cuesoft. Shipped Google Sign-In, schema based input and password validation, a JWT duplicate token fix, expense CRUD fixes, Docker and CORS configuration fixes, replaced hardcoded URLs and SMTP settings with configurable environment variables, and an AI powered financial document processing and transaction insights feature.",
+    tags: ["Next.js", "TypeScript", "Go"],
     link: { href: "https://expendit.cuesoft.io/", label: "View live app" },
   },
 ];
 
 const personalProjects: Project[] = [
   {
-    name: "Self-Improving Language Model",
-    meta: "Research Project · 2026",
-    description:
-      "STaR style self-improvement (expert iteration) for Qwen2.5-0.5B on GSM8K math. The model samples its own step by step solutions, a verifier keeps only the correct ones, and LoRA fine-tuning on those produces the next round's model, with no human written rationales. The full pipeline (batched sampling, answer verification, LoRA training loop and held-out evaluation with significance testing) is written from scratch in PyTorch, without a training framework.",
-    tags: ["Python", "PyTorch", "Transformers", "PEFT / LoRA", "Expert Iteration"],
-    link: { href: "https://github.com/siyanbolagiggs1/self-improving-lm", label: "View code" },
-  },
-  {
     name: "Pulse",
     meta: "May 2026 to Present",
     description:
-      "A social engagement marketplace: any user can fund a repost campaign, and any user can earn money completing one. Built end to end, a Next.js dashboard with role aware navigation and SSE powered live notifications, an influence scoring and fraud detection engine, Paystack integration for real bank top ups and payouts, and a self-learning AI support agent: every real admin reply is embedded and stored, so the agent answers similar questions on its own next time without retraining, retrieving learned answers with hybrid search (vector plus BM25, fused with reciprocal rank fusion) over Groq and Gemini. Simplified an earlier business/promoter role split into a single unified user role. Deployed with Docker and CI/CD to Railway and Vercel.",
-    tags: ["Next.js", "TypeScript", "Go (Gin)", "MongoDB", "Redis", "Paystack", "RAG", "Groq & Gemini", "Docker", "n8n"],
+      "A social engagement marketplace: any user can fund a repost campaign, and any user can earn money completing one. Built end to end, a Next.js dashboard with role aware navigation and SSE powered live notifications, an influence scoring and fraud detection engine, Paystack integration for real bank top ups and payouts, and an AI support assistant using the Groq and Gemini APIs. Simplified an earlier business/promoter role split into a single unified user role. Deployed with Docker and CI/CD to Railway and Vercel.",
+    tags: ["Next.js", "TypeScript", "Go (Gin)", "MongoDB", "Redis", "Paystack", "Groq & Gemini", "Docker", "n8n"],
     link: { href: "https://pulse-murex-five.vercel.app/", label: "View live app" },
   },
 ];
 
 const skills = [
-  { group: "Languages", items: ["Python", "TypeScript", "JavaScript", "Go"] },
-  {
-    group: "ML & RL",
-    items: ["PyTorch", "Hugging Face Transformers", "PEFT / LoRA", "Expert Iteration (STaR)", "RL Environments & Verifiers", "Model Evaluation"],
-  },
+  { group: "Languages", items: ["TypeScript", "JavaScript", "Go"] },
   {
     group: "Frontend",
     items: ["React", "Next.js", "React Native", "Tailwind CSS", "shadcn/ui", "Zustand", "React Hook Form"],
   },
   {
     group: "Backend",
-    items: ["Node.js", "NestJS", "Express", "Go (Gin)", "FastAPI", "REST API design", "Microservices", "JSON Schema (Ajv, Joi, Zod)"],
+    items: ["Node.js", "Express", "Go (Gin)", "REST API design", "Microservices", "JSON Schema (Ajv, Joi, Zod)"],
   },
   {
     group: "Data & Infra",
-    items: ["PostgreSQL", "MongoDB", "Redis", "Apache Kafka", "Docker", "Kubernetes (Helm)", "GCP (Cloud Run)", "GitHub Actions CI/CD"],
+    items: ["MongoDB", "Mongoose", "SQL", "Redis", "Docker", "GitHub Actions CI/CD", "Google Cloud Storage"],
   },
   { group: "Real-time & Auth", items: ["WebSocket", "Socket.io", "Server-Sent Events", "JWT", "OAuth (Google)", "SMS OTP (Twilio, Termii)"] },
   { group: "Payments", items: ["Paystack (Transactions & Transfers)", "Stripe (Payment Intents, Connect)"] },
-  {
-    group: "AI / LLM",
-    items: ["RAG & hybrid search", "pgvector", "MCP servers", "Model routing & fallback", "Prompt injection defense", "Claude", "Gemini & Vertex AI", "Groq", "OpenAI Whisper"],
-  },
+  { group: "AI / LLM", items: ["OpenAI Whisper (speech to text)", "Groq API", "Gemini API", "Embeddings & retrieval"] },
   { group: "Automation", items: ["n8n", "HubSpot CRM", "GoHighLevel", "Webhook integrations"] },
 ];
 
@@ -204,14 +189,14 @@ export default function Home() {
         <header className="hero" id="hero">
           <div className="hero-glow" id="heroGlow" aria-hidden="true"></div>
           <div className="hero-inner">
-            <p className="mono eyebrow reveal">Software Engineer, AI Systems / Lagos, Nigeria</p>
+            <p className="mono eyebrow reveal">Full Stack Engineer / Lagos, Nigeria</p>
             <h1 className="hero-name reveal">
               <span className="name-line">Khalid</span>
               <span className="name-line accent-text">Siyanbola</span>
             </h1>
             <p className="tagline reveal">
-              I build production AI systems and the backends behind them: RL training environments for frontier models,
-              retrieval that learns from verified answers, and self-improving models, using Python, PyTorch, Go and TypeScript.
+              I build reliable full stack products end to end, marketplaces, real time systems, AI powered features, and fintech tools,
+              using Go, Node.js, React, and React Native.
             </p>
             <ContactLinks primaryLabel="Say hello" />
           </div>
@@ -235,13 +220,12 @@ export default function Home() {
         <section className="section" id="about">
           <p className="mono section-num reveal">01 / About</p>
           <p className="about reveal">
-            Five years building production software end to end, now focused on AI systems. I build reinforcement
-            learning environments that train frontier models, retrieval services that keep learning from verified
-            answers after deployment, and self-improvement experiments where a model trains on its own verified
-            outputs. Before that I shipped REST APIs across seven microservices for a live social app, including AI
-            speech to text for voice messages, and built a two sided marketplace with a self-learning support agent on
-            my own. I care about clean contracts, honest evaluation, and cutting complexity out of a system wherever I
-            find it.
+            Five years building production software end to end, from data model to deployed API to UI. I&apos;ve
+            shipped REST APIs across seven microservices for a live social app, including AI speech to text for voice
+            messages, and independently designed and built
+            a two sided marketplace, backend, frontend, payments, and an AI support assistant, on my own. I care about
+            clean API contracts, schemas that don&apos;t break downstream consumers, and cutting complexity out of a
+            system wherever I find it.
           </p>
           <div className="stat-row">
             {aboutStats.map((s) => (
@@ -265,7 +249,7 @@ export default function Home() {
 
         {/* PERSONAL PROJECT */}
         <section className="section" id="projects">
-          <p className="mono section-num reveal">03 / Projects</p>
+          <p className="mono section-num reveal">03 / Personal Project</p>
           {personalProjects.map((p) => (
             <ProjectCard key={p.name} {...p} />
           ))}

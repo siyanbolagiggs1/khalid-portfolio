@@ -14,15 +14,15 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "700"],
 });
 
-const title = "Khalid Siyanbola, Software Engineer, AI Systems";
+const title = "Khalid Siyanbola, Full Stack Engineer";
 const shareDescription =
-  "I build production AI systems: RL environments for frontier models, self-learning retrieval, and self-improving models.";
+  "I build reliable full stack products end to end, marketplaces, real time systems, and fintech tools.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://khalid-portfolio-x78h.onrender.com"),
   title,
   description:
-    "Software engineer building AI systems: RL training environments, retrieval that learns from verified answers, and self-improving models.",
+    "Full stack engineer building marketplaces, real time systems, and fintech products end to end.",
   openGraph: {
     type: "website",
     title,
