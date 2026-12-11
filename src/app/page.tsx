@@ -19,7 +19,7 @@ const marquee = [
 ];
 
 const aboutStats = [
-  { value: 4, label: "years building production software" },
+  { value: 5, label: "years building production software" },
   { value: 7, label: "microservices shipped on JustTalk" },
   { value: 3, label: "production projects, solo and team" },
 ];
@@ -235,7 +235,7 @@ export default function Home() {
         <section className="section" id="about">
           <p className="mono section-num reveal">01 / About</p>
           <p className="about reveal">
-            Four years building production software end to end, now focused on AI systems. I build reinforcement
+            Five years building production software end to end, now focused on AI systems. I build reinforcement
             learning environments that train frontier models, retrieval services that keep learning from verified
             answers after deployment, and self-improvement experiments where a model trains on its own verified
             outputs. Before that I shipped REST APIs across seven microservices for a live social app, including AI
