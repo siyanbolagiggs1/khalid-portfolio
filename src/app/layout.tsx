@@ -19,7 +19,7 @@ const shareDescription =
   "I build production AI systems: RL environments for frontier models, self-learning retrieval, and self-improving models.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://khalid-portfolio.onrender.com"),
+  metadataBase: new URL("https://khalid-portfolio-x78h.onrender.com"),
   title,
   description:
     "Software engineer building AI systems: RL training environments, retrieval that learns from verified answers, and self-improving models.",
